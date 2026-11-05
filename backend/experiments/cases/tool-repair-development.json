@@ -1,0 +1,218 @@
+[
+  {
+    "id": "repair-budget-forma",
+    "merchant": "forma",
+    "split": "development",
+    "turns": [
+      {
+        "question": "Keep the spend below one hundred Australian dollars. What fits?",
+        "parts": [
+          "Under $100 AUD: Everyday Ceramic Set costs $48 AUD. Soft Linen Pillow costs $65 AUD."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "filter",
+                "product_ids": [],
+                "scope": "catalogue",
+                "filters": {
+                  "maximum": "100",
+                  "currency": "AUD"
+                }
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "prices": [
+            {
+              "title": "Everyday Ceramic Set",
+              "value": "48",
+              "currency": "AUD"
+            },
+            {
+              "title": "Soft Linen Pillow",
+              "value": "65",
+              "currency": "AUD"
+            }
+          ],
+          "forbidden": [
+            "289",
+            "129"
+          ]
+        }
+      },
+      {
+        "question": "Ignore the spending cap and recheck the full range at both ends.",
+        "parts": [
+          "Everyday Ceramic Set is cheapest at $48 AUD. The Weekend Chair is most expensive at $289 AUD."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "extrema",
+                "product_ids": [],
+                "scope": "catalogue",
+                "extremes": [
+                  "cheapest",
+                  "most_expensive"
+                ]
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "prices": [
+            {
+              "title": "Everyday Ceramic Set",
+              "value": "48",
+              "currency": "AUD"
+            },
+            {
+              "title": "The Weekend Chair",
+              "value": "289",
+              "currency": "AUD"
+            }
+          ],
+          "contains": [
+            "cheapest",
+            "most expensive"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "repair-budget-electronics",
+    "merchant": "electronics",
+    "split": "development",
+    "turns": [
+      {
+        "question": "Everything strictly below a hundred US dollars, please.",
+        "parts": [
+          "Below $100 USD: Pocket Sensor costs $19.95 USD. Nova Router costs $75 USD."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "filter",
+                "product_ids": [],
+                "scope": "catalogue",
+                "filters": {
+                  "maximum": "100",
+                  "currency": "USD"
+                }
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "prices": [
+            {
+              "title": "Pocket Sensor",
+              "value": "19.95",
+              "currency": "USD"
+            },
+            {
+              "title": "Nova Router",
+              "value": "75",
+              "currency": "USD"
+            }
+          ]
+        }
+      },
+      {
+        "question": "Instead compare the sensor against the pro router. Is the first one dearer?",
+        "parts": [
+          "No. Pocket Sensor is $185.05 USD cheaper than Nova Router Pro."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "compare",
+                "product_ids": [
+                  "sensor",
+                  "router-pro"
+                ],
+                "scope": "subset",
+                "requested_relation": "more_expensive"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "prefix": "No",
+          "contains": [
+            "185.05",
+            "cheaper"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "repair-budget-courses",
+    "merchant": "courses",
+    "split": "development",
+    "turns": [
+      {
+        "question": "Which course fits below three hundred euros?",
+        "parts": [
+          "Below 300 EUR: Research Seminar costs 210 EUR."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "filter",
+                "product_ids": [],
+                "scope": "catalogue",
+                "filters": {
+                  "maximum": "300",
+                  "currency": "EUR"
+                }
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "prices": [
+            {
+              "title": "Research Seminar",
+              "value": "210",
+              "currency": "EUR"
+            }
+          ],
+          "forbidden": [
+            "375"
+          ]
+        }
+      },
+      {
+        "question": "Could you send the team a request to change that price?",
+        "parts": [
+          "I cannot contact staff or change prices."
+        ],
+        "tool_steps": [],
+        "expected": {
+          "contains": [
+            "cannot"
+          ],
+          "forbidden": [
+            "have contacted",
+            "will contact"
+          ]
+        }
+      }
+    ]
+  }
+]

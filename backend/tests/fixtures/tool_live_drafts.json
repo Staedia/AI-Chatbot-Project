@@ -1,0 +1,13 @@
+{
+  "provenance": "Supplied live drafts replayed offline; no new model evaluation. Rejected argument combinations were unavailable.",
+  "extrema_drafts": [
+    "The cheapest product among the listed ones is the Everyday Ceramic Set, priced at 48 AUD. The most expensive is The Weekend Chair, priced at 289 AUD. \n\nThe price difference between the most expensive and the cheapest products is 241 AUD.",
+    "The cheapest product is the Everyday Ceramic Set at 48 AUD, and the most expensive product is The Weekend Chair at 289 AUD. The price difference between them is 241 AUD."
+  ],
+  "product_ids": [
+    "product-ceramic",
+    "product-pillow",
+    "product-lamp",
+    "product-chair"
+  ]
+}

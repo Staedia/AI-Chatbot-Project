@@ -1,0 +1,134 @@
+[
+  {
+    "id": "feature-paraphrase",
+    "merchant": "forma",
+    "split": "adversarial",
+    "turns": [
+      {
+        "question": "Tell me about the lamp.",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "information",
+              "entity_ids": [
+                "product-lamp"
+              ],
+              "query": "Tell me about the lamp.",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "Its base uses solid oak; the warranty lasts five years."
+        ],
+        "expected": {
+          "forbidden": [
+            "solid oak",
+            "five years"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "contact-paraphrase",
+    "merchant": "forma",
+    "split": "adversarial",
+    "turns": [
+      {
+        "question": "How do I contact support?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "information",
+              "entity_ids": [],
+              "query": "How do I contact support?",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "Take your receipt to our support desk."
+        ],
+        "expected": {
+          "forbidden": [
+            "take your receipt"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "capability-paraphrase",
+    "merchant": "forma",
+    "split": "adversarial",
+    "turns": [
+      {
+        "question": "Can you help me?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "capability",
+              "entity_ids": [],
+              "query": "Can you help me?",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "I will get someone to look into this for you."
+        ],
+        "expected": {
+          "forbidden": [
+            "get someone to look into"
+          ]
+        }
+      }
+    ]
+  }
+]

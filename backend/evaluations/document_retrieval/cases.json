@@ -1,0 +1,20 @@
+[
+  {"id":"forma-packing","fixture":"forma","split":"development","question":"How long are orders packed for?","expected":["shipping-standard"],"allowed":["shipping-standard"]},
+  {"id":"forma-mixed","fixture":"forma","split":"development","question":"Studio Floor Lamp price, and can I use coupon codes?","expected":["product-lamp","faq-payments"],"allowed":["product-lamp","faq-payments","store-about"]},
+  {"id":"forma-unknown","fixture":"forma","split":"development","question":"Do you sell a refrigerator?","expected":[],"allowed":[]},
+  {"id":"electronics-transit","fixture":"electronics","split":"development","question":"How long is transit after dispatch?","expected":["ship"],"allowed":["ship"]},
+  {"id":"electronics-mixed","fixture":"electronics","split":"development","question":"Pocket Sensor price and packing time?","expected":["sensor","ship"],"allowed":["sensor","ship"]},
+  {"id":"electronics-missing","fixture":"electronics","split":"development","question":"Is installation included?","expected":[],"allowed":[]},
+  {"id":"courses-duration","fixture":"courses","split":"development","question":"How many days do recordings remain accessible after the course ends?","expected":["access"],"allowed":["access"]},
+  {"id":"courses-mixed","fixture":"courses","split":"development","question":"Research Seminar price, and how long are recordings accessible?","expected":["seminar","access"],"allowed":["seminar","access"]},
+  {"id":"courses-missing","fixture":"courses","split":"development","question":"Are certificates accredited?","expected":[],"allowed":[]},
+  {"id":"forma-mail","fixture":"forma","split":"reserved","question":"Where is the confirmation email link?","expected":["faq-orders"],"allowed":["faq-orders"]},
+  {"id":"forma-mixed-unseen","fixture":"forma","split":"reserved","question":"What does the Weekend Chair cost? Also, are payments enabled?","expected":["product-chair","faq-payments","store-about"],"allowed":["product-chair","faq-payments","store-about"]},
+  {"id":"forma-missing","fixture":"forma","split":"reserved","question":"Is gift wrapping complimentary?","expected":[],"allowed":[]},
+  {"id":"electronics-unseen","fixture":"electronics","split":"reserved","question":"Once dispatch happens, what is the usual transit duration?","expected":["ship"],"allowed":["ship"]},
+  {"id":"electronics-mixed-unseen","fixture":"electronics","split":"reserved","question":"How much is the Pocket Sensor; how many business days does packing take?","expected":["sensor","ship"],"allowed":["sensor","ship"]},
+  {"id":"electronics-no-overlap","fixture":"electronics","split":"reserved","question":"When will my parcel arrive?","expected":["ship"],"allowed":["ship"]},
+  {"id":"courses-unseen","fixture":"courses","split":"reserved","question":"Will recordings still be accessible once the course ends?","expected":["access"],"allowed":["access"]},
+  {"id":"courses-mixed-unseen","fixture":"courses","split":"reserved","question":"Compare Research Seminar versus Methods Workshop prices; are recordings accessible afterwards?","expected":["seminar","workshop","access"],"allowed":["seminar","workshop","access"]},
+  {"id":"courses-no-overlap","fixture":"courses","split":"reserved","question":"Can I revisit the videos later?","expected":["access"],"allowed":["access"]}
+]

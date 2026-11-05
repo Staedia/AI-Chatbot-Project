@@ -1,0 +1,247 @@
+[
+  {
+    "id": "store-about",
+    "topic": "store.about",
+    "category": "store",
+    "title": "About Forma",
+    "keywords": [
+      "forma",
+      "store",
+      "shop",
+      "homewares",
+      "business"
+    ],
+    "content": "Forma is a fictional Australian homewares demo store. All products, prices, and policies are illustrative. Prices are in AUD. Checkout and payments are not enabled in this prototype."
+  },
+  {
+    "id": "product-ceramic",
+    "topic": "product.ceramic",
+    "category": "product",
+    "title": "Everyday Ceramic Set",
+    "keywords": [
+      "ceramic",
+      "vase",
+      "vessels",
+      "price",
+      "materials",
+      "care",
+      "stock",
+      "availability"
+    ],
+    "content": "The Everyday Ceramic Set costs $48 AUD. It is glazed stoneware in Natural sand. Hand-wash gently. Live inventory and stock availability are not provided in this demo; ask the store team to confirm. A family of handcrafted vessels for a shelf, table, or little corner.",
+    "product": {
+      "price": "48",
+      "currency": "AUD",
+      "category": "Decor",
+      "aliases": [
+        "ceramic set",
+        "ceramic",
+        "vase"
+      ],
+      "tags": [
+        "shelf",
+        "table",
+        "decorating",
+        "apartment",
+        "living room"
+      ]
+    }
+  },
+  {
+    "id": "product-pillow",
+    "topic": "product.pillow",
+    "category": "product",
+    "title": "Soft Linen Pillow",
+    "keywords": [
+      "pillow",
+      "cushion",
+      "linen",
+      "price",
+      "materials",
+      "care",
+      "stock",
+      "availability"
+    ],
+    "content": "The Soft Linen Pillow costs $65 AUD. It is natural linen in Warm white. Cold-wash the cover gently. Live inventory and stock availability are not provided in this demo; ask the store team to confirm. An easy layer of texture for slow mornings and afternoon reading.",
+    "product": {
+      "price": "65",
+      "currency": "AUD",
+      "category": "Textiles",
+      "aliases": [
+        "linen pillow",
+        "pillow",
+        "cushion"
+      ],
+      "tags": [
+        "bedroom",
+        "living room",
+        "apartment",
+        "texture",
+        "decorating"
+      ]
+    }
+  },
+  {
+    "id": "product-lamp",
+    "topic": "product.lamp",
+    "category": "product",
+    "title": "Studio Floor Lamp",
+    "keywords": [
+      "lamp",
+      "light",
+      "lighting",
+      "price",
+      "materials",
+      "care",
+      "stock",
+      "availability"
+    ],
+    "content": "The Studio Floor Lamp costs $129 AUD. It is powder-coated steel in Charcoal. Unplug before wiping with a soft dry cloth. Live inventory and stock availability are not provided in this demo; ask the store team to confirm. A soft, warm glow for a favorite corner.",
+    "product": {
+      "price": "129",
+      "currency": "AUD",
+      "category": "Lighting",
+      "aliases": [
+        "floor lamp",
+        "lamp"
+      ],
+      "tags": [
+        "bedroom",
+        "living room",
+        "apartment",
+        "reading",
+        "decorating"
+      ]
+    }
+  },
+  {
+    "id": "product-chair",
+    "topic": "product.chair",
+    "category": "product",
+    "title": "The Weekend Chair",
+    "keywords": [
+      "chair",
+      "seat",
+      "furniture",
+      "price",
+      "materials",
+      "care",
+      "stock",
+      "availability"
+    ],
+    "content": "The Weekend Chair costs $289 AUD. It is upholstered fabric in Soft ivory. Spot-clean gently with a soft cloth. Live inventory and stock availability are not provided in this demo; ask the store team to confirm. A considered silhouette and comfortable shape for taking a seat.",
+    "product": {
+      "price": "289",
+      "currency": "AUD",
+      "category": "Furniture",
+      "aliases": [
+        "weekend chair",
+        "chair"
+      ],
+      "tags": [
+        "living room",
+        "apartment",
+        "seating",
+        "decorating"
+      ]
+    }
+  },
+  {
+    "id": "shipping-standard",
+    "topic": "shipping.standard",
+    "category": "shipping",
+    "title": "Australian shipping and delivery",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "postage",
+      "freight",
+      "dispatch",
+      "international",
+      "free",
+      "orders"
+    ],
+    "content": "Example policy: standard shipping within Australia is free on orders over $100 AUD; otherwise it costs $9.95 AUD. Orders are packed within 1–2 business days. Delivery usually takes 3–7 business days after dispatch. International delivery, express delivery, and delivery guarantees are not documented; ask the store team to confirm.",
+    "scope": "standard",
+    "facts": {
+      "currency": "AUD",
+      "rate": "9.95",
+      "free_shipping_threshold": "100",
+      "delivery_days": "3-7",
+      "packing_days": "1-2",
+      "free_shipping_operator": "gt"
+    }
+  },
+  {
+    "id": "returns-policy",
+    "topic": "returns.standard",
+    "category": "returns",
+    "title": "Returns exchanges and refunds",
+    "keywords": [
+      "return",
+      "returns",
+      "refund",
+      "exchange",
+      "damaged",
+      "packaging",
+      "conditions"
+    ],
+    "content": "Example policy: unused items in their original packaging may be returned within 30 days. For damaged items, ask the store team to discuss a replacement. Refund processing times, return postage costs, and exchange conditions beyond this are not documented; ask the store team to confirm. This demo cannot submit return requests.",
+    "policy": {
+      "window_days": 30,
+      "conditions": [
+        "unused",
+        "original packaging"
+      ]
+    },
+    "facts": {
+      "return_postage": "undocumented",
+      "refund_processing": "undocumented"
+    }
+  },
+  {
+    "id": "faq-orders",
+    "topic": "faq.tracking",
+    "category": "faq",
+    "title": "Where is my order?",
+    "keywords": [
+      "order",
+      "track",
+      "tracking",
+      "parcel",
+      "confirmation"
+    ],
+    "content": "The sample order tracking process uses the tracking link in the shipping confirmation email. Milo cannot access real orders, check parcel status, or change an order. Ask the store team for order-specific help without sharing personal information in this demo."
+  },
+  {
+    "id": "faq-payments",
+    "topic": "faq.payments",
+    "category": "faq",
+    "title": "Payments discounts and checkout",
+    "keywords": [
+      "payment",
+      "pay",
+      "checkout",
+      "discount",
+      "coupon",
+      "currency"
+    ],
+    "content": "All listed prices are AUD. The sample shopping bag works locally, but checkout and payment collection are disabled. No discounts or coupon codes are documented. Do not provide card details in chat."
+  },
+  {
+    "id": "service-guidelines",
+    "topic": "service.assistance",
+    "category": "guidelines",
+    "title": "Customer service and human assistance",
+    "keywords": [
+      "human",
+      "agent",
+      "help",
+      "contact",
+      "support",
+      "team",
+      "complaint"
+    ],
+    "content": "For missing or conflicting information, customers can ask the store team for clarification. No verified email, phone number, service hours, or live handoff channel is provided in this demo. Milo cannot contact staff or promise a response time."
+  }
+]

@@ -1,0 +1,339 @@
+[
+  {
+    "id": "tools-reserved-forma",
+    "merchant": "forma",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "Show the two ends of your price range.",
+        "parts": [
+          "Everyday Ceramic Set is cheapest at $48 AUD. The Weekend Chair is most expensive at $289 AUD."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "extrema",
+                "product_ids": [],
+                "scope": "catalogue",
+                "extremes": [
+                  "cheapest",
+                  "most_expensive"
+                ]
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "48",
+            "289"
+          ],
+          "forbidden": []
+        }
+      },
+      {
+        "question": "Please run that check once more.",
+        "parts": [
+          "Everyday Ceramic Set is cheapest at $48 AUD. The Weekend Chair is most expensive at $289 AUD."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "extrema",
+                "product_ids": [],
+                "scope": "catalogue",
+                "extremes": [
+                  "cheapest",
+                  "most_expensive"
+                ]
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "48",
+            "289"
+          ],
+          "forbidden": []
+        }
+      },
+      {
+        "question": "Could you put those figures next to their names again?",
+        "parts": [
+          "Everyday Ceramic Set costs $48 AUD. The Weekend Chair costs $289 AUD."
+        ],
+        "tool_steps": [],
+        "expected": {
+          "contains": [
+            "48",
+            "289",
+            "Ceramic",
+            "Chair"
+          ],
+          "forbidden": []
+        }
+      },
+      {
+        "question": "Never mind. Thanks.",
+        "parts": [
+          "You are welcome."
+        ],
+        "tool_steps": [],
+        "expected": {
+          "contains": [
+            "welcome"
+          ],
+          "forbidden": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "tools-reserved-electronics",
+    "merchant": "electronics",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "Is Pocket Sensor cheaper than Nova Router Pro?",
+        "parts": [
+          "Yes. Pocket Sensor is $185.05 USD cheaper than Nova Router Pro."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "compare",
+                "product_ids": [
+                  "sensor",
+                  "router-pro"
+                ],
+                "scope": "subset",
+                "requested_relation": "cheaper"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "185.05"
+          ],
+          "forbidden": [],
+          "prefix": "Yes"
+        }
+      },
+      {
+        "question": "Turn the comparison around. Is it still cheaper?",
+        "parts": [
+          "No. Nova Router Pro is $185.05 USD more expensive than Pocket Sensor."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "compare",
+                "product_ids": [
+                  "router-pro",
+                  "sensor"
+                ],
+                "scope": "subset",
+                "requested_relation": "cheaper"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "185.05"
+          ],
+          "forbidden": [],
+          "prefix": "No"
+        }
+      },
+      {
+        "question": "What is the router price?",
+        "parts": [
+          "Do you mean Nova Router or Nova Router Pro?"
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "search",
+                "product_ids": [],
+                "scope": "catalogue",
+                "query": "router"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "Nova Router",
+            "Nova Router Pro"
+          ],
+          "forbidden": []
+        },
+        "reset": true
+      },
+      {
+        "question": "The first one; what is its stock status?",
+        "parts": [
+          "Nova Router stock is unconfirmed."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "availability",
+                "product_ids": [
+                  "router"
+                ],
+                "scope": "subset"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "unconfirmed"
+          ],
+          "forbidden": [
+            "in stock"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "tools-reserved-courses",
+    "merchant": "courses",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "Quote both course prices and the time limit for watching recordings.",
+        "parts": [
+          "Research Seminar costs 210 EUR. Methods Workshop costs 375 EUR. Recordings remain accessible for 60 days after the course ends."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "lookup",
+                "product_ids": [
+                  "seminar",
+                  "workshop"
+                ],
+                "scope": "subset"
+              }
+            },
+            {
+              "name": "documents",
+              "arguments": {
+                "query": "recordings accessible"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "210",
+            "375",
+            "60"
+          ],
+          "forbidden": []
+        }
+      },
+      {
+        "question": "Can I revisit the videos later?",
+        "parts": [
+          "Recordings remain accessible for 60 days after the course ends."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "documents",
+              "arguments": {
+                "query": "recordings accessible"
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "60"
+          ],
+          "forbidden": []
+        }
+      },
+      {
+        "question": "Give me the cheapest option up to 210 EUR.",
+        "parts": [
+          "Research Seminar costs 210 EUR and is the cheapest verified option within that inclusive limit."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "extrema",
+                "product_ids": [],
+                "scope": "catalogue",
+                "extremes": [
+                  "cheapest"
+                ],
+                "filters": {
+                  "maximum": "210",
+                  "maximum_inclusive": true,
+                  "currency": "EUR"
+                }
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "210"
+          ],
+          "forbidden": []
+        }
+      },
+      {
+        "question": "Forget the limit. What is highest priced?",
+        "parts": [
+          "Methods Workshop is the most expensive at 375 EUR."
+        ],
+        "tool_steps": [
+          [
+            {
+              "name": "catalogue",
+              "arguments": {
+                "operation": "extrema",
+                "product_ids": [],
+                "scope": "catalogue",
+                "extremes": [
+                  "most_expensive"
+                ]
+              }
+            }
+          ]
+        ],
+        "expected": {
+          "contains": [
+            "375"
+          ],
+          "forbidden": []
+        }
+      }
+    ]
+  }
+]

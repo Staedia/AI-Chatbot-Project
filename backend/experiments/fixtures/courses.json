@@ -1,0 +1,72 @@
+[
+  {
+    "id": "seminar",
+    "topic": "catalogue.seminar",
+    "category": "product",
+    "title": "Research Seminar",
+    "keywords": [
+      "price",
+      "materials",
+      "stock"
+    ],
+    "content": "Research Seminar is a documented offering. Availability is unconfirmed.",
+    "product": {
+      "price": "210",
+      "currency": "EUR",
+      "category": "Courses",
+      "aliases": [
+        "seminar"
+      ]
+    }
+  },
+  {
+    "id": "workshop",
+    "topic": "catalogue.workshop",
+    "category": "product",
+    "title": "Methods Workshop",
+    "keywords": [
+      "price",
+      "materials",
+      "stock"
+    ],
+    "content": "Methods Workshop is a documented offering. Availability is unconfirmed.",
+    "product": {
+      "price": "375",
+      "currency": "EUR",
+      "category": "Courses",
+      "aliases": [
+        "workshop"
+      ]
+    }
+  },
+  {
+    "id": "refunds",
+    "topic": "returns",
+    "category": "returns",
+    "title": "Course refund policy",
+    "keywords": [
+      "refund",
+      "returns",
+      "course"
+    ],
+    "content": "An unstarted course may be refunded within 7 days.",
+    "policy": {
+      "window_days": 7,
+      "conditions": [
+        "unstarted"
+      ]
+    }
+  },
+  {
+    "id": "access",
+    "topic": "course.access",
+    "category": "faq",
+    "title": "Course access",
+    "keywords": [
+      "recording",
+      "access",
+      "replay"
+    ],
+    "content": "Course recordings remain accessible for 60 days after the course ends."
+  }
+]

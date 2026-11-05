@@ -1,0 +1,283 @@
+[
+  {
+    "id": "forma-extrema-recheck",
+    "fixture": "forma",
+    "turns": [
+      [
+        "Tell me the cheapest and most expensive products.",
+        "The cheapest is Everyday Ceramic Set at $48 AUD; the most expensive is The Weekend Chair at $289 AUD."
+      ],
+      [
+        "Can you double-check both?",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "cheapest",
+        "most_expensive"
+      ],
+      "selected": [
+        "product-ceramic",
+        "product-chair"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "electronics-extrema-confirm",
+    "fixture": "electronics",
+    "turns": [
+      [
+        "What are the cheapest and most expensive products?",
+        "Pocket Sensor is lowest at $19.95 USD; Nova Router Pro is highest at $205 USD."
+      ],
+      [
+        "Are you certain about those two?",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "cheapest",
+        "most_expensive"
+      ],
+      "selected": [
+        "sensor",
+        "router-pro"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "courses-result-recheck",
+    "fixture": "courses",
+    "turns": [
+      [
+        "Cheapest and most expensive please.",
+        "Research Seminar is cheapest at 210 EUR and Methods Workshop is most expensive at 375 EUR."
+      ],
+      [
+        "Please verify those results again.",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "cheapest",
+        "most_expensive"
+      ],
+      "selected": [
+        "seminar",
+        "workshop"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "forma-clear-budget",
+    "fixture": "forma",
+    "turns": [
+      [
+        "Show products under $100.",
+        "Everyday Ceramic Set and Soft Linen Pillow fit."
+      ],
+      [
+        "Change my budget to under $80.",
+        "Both remain eligible."
+      ],
+      [
+        "Forget the budget. Cheapest in the entire catalogue?",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "cheapest"
+      ],
+      "selected": [
+        "product-ceramic"
+      ],
+      "constraints": {},
+      "clarification": false
+    }
+  },
+  {
+    "id": "electronics-subject-stock",
+    "fixture": "electronics",
+    "turns": [
+      [
+        "Is Pocket Sensor cheaper than Nova Router Pro?",
+        "Yes, Pocket Sensor is $185.05 USD cheaper."
+      ],
+      [
+        "Is it in stock?",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "availability"
+      ],
+      "subject": "sensor",
+      "selected": [
+        "sensor"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "electronics-clarification-both",
+    "fixture": "electronics",
+    "turns": [
+      [
+        "Is the router in stock?",
+        "Which router: Nova Router or Nova Router Pro?"
+      ],
+      [
+        "Both of those.",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "availability"
+      ],
+      "selected": [
+        "router",
+        "router-pro"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "electronics-necessary-clarification",
+    "fixture": "electronics",
+    "turns": [
+      [
+        "Is the router in stock?",
+        ""
+      ]
+    ],
+    "expect": {
+      "clarification": true,
+      "candidates": [
+        "router",
+        "router-pro"
+      ]
+    }
+  },
+  {
+    "id": "forma-subject-correction",
+    "fixture": "forma",
+    "turns": [
+      [
+        "What is the lamp price?",
+        "Studio Floor Lamp is $129 AUD."
+      ],
+      [
+        "No, I meant the chair.",
+        "It is $289 AUD."
+      ],
+      [
+        "What does it cost?",
+        ""
+      ]
+    ],
+    "expect": {
+      "subject": "product-chair",
+      "selected": [
+        "product-chair"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "courses-topic-return-to-product",
+    "fixture": "courses",
+    "turns": [
+      [
+        "What is Research Seminar price?",
+        "210 EUR."
+      ],
+      [
+        "How long can I access recordings?",
+        "60 days after the course ends."
+      ],
+      [
+        "What is Methods Workshop price?",
+        "375 EUR."
+      ],
+      [
+        "Is it available?",
+        ""
+      ]
+    ],
+    "expect": {
+      "subject": "workshop",
+      "selected": [
+        "workshop"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "courses-mixed-request-repeat",
+    "fixture": "courses",
+    "turns": [
+      [
+        "What is Research Seminar price and how long are recordings accessible?",
+        "Research Seminar costs 210 EUR. Recordings remain accessible for 60 days after the course ends."
+      ],
+      [
+        "Can you check both answers again?",
+        ""
+      ]
+    ],
+    "expect": {
+      "selected": [
+        "seminar",
+        "access"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "forma-frustration-continuation",
+    "fixture": "forma",
+    "turns": [
+      [
+        "What does Studio Floor Lamp cost?",
+        "129 AUD."
+      ],
+      [
+        "This is frustrating.",
+        "I understand."
+      ],
+      [
+        "Could you confirm its price?",
+        ""
+      ]
+    ],
+    "expect": {
+      "subject": "product-lamp",
+      "selected": [
+        "product-lamp"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "forma-insufficient-context",
+    "fixture": "forma",
+    "turns": [
+      [
+        "Is it in stock?",
+        ""
+      ]
+    ],
+    "expect": {
+      "clarification": true
+    }
+  }
+]

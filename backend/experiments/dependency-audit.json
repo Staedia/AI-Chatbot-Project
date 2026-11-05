@@ -1,0 +1,326 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.5",
+    "license": "MIT",
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "certifi",
+    "version": "2026.10.23",
+    "license": "MPL-2.0",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.2",
+    "license": "MIT",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "click",
+    "version": "8.5.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "license": "",
+    "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,!=3.5.*,!=3.6.*,>=2.7"
+  },
+  {
+    "name": "distro",
+    "version": "1.9.0",
+    "license": "Apache License, Version 2.0",
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "fastapi",
+    "version": "0.162.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "license": "MIT",
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "httpcore2",
+    "version": "2.16.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "httpx2",
+    "version": "2.16.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "iniconfig",
+    "version": "2.3.1",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "jiter",
+    "version": "0.18.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "jsonpatch",
+    "version": "1.41",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "jsonpointer",
+    "version": "3.8",
+    "license": "Modified BSD License",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "langchain-core",
+    "version": "1.7.4",
+    "license": "MIT",
+    "requires_python": "<4.0.0,>=3.10.0"
+  },
+  {
+    "name": "langchain-protocol",
+    "version": "0.0.20",
+    "license": "MIT",
+    "requires_python": "<4.0.0,>=3.10.0"
+  },
+  {
+    "name": "langgraph",
+    "version": "1.2.19",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "langgraph-checkpoint",
+    "version": "4.3.1",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "langgraph-prebuilt",
+    "version": "1.1.1",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "langgraph-sdk",
+    "version": "0.4.11",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "langsmith",
+    "version": "0.14.17",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "openai",
+    "version": "2.54.0",
+    "license": "Apache-2.0",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "opentelemetry-api",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "orjson",
+    "version": "3.13.0",
+    "license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "ormsgpack",
+    "version": "1.13.0",
+    "license": "Apache-2.0 OR MIT",
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "license": "Apache-2.0 OR BSD-2-Clause",
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "pluggy",
+    "version": "1.7.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.2",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "pydantic-settings",
+    "version": "2.16.2",
+    "license": "MIT",
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.2",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "license": "BSD-2-Clause",
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "pytest",
+    "version": "9.2.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.2.4",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "license": "MIT",
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "license": "Apache-2.0",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "requests-toolbelt",
+    "version": "1.0.0",
+    "license": "Apache 2.0",
+    "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*"
+  },
+  {
+    "name": "sniffio",
+    "version": "1.3.1",
+    "license": "MIT OR Apache-2.0",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "starlette",
+    "version": "1.10.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "tenacity",
+    "version": "9.2.1",
+    "license": "Apache-2.0",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "tqdm",
+    "version": "4.70.1",
+    "license": "MPL-2.0 AND MIT",
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "truststore",
+    "version": "0.10.5",
+    "license": "MIT",
+    "requires_python": ">= 3.10"
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.4",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0",
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "license": "MIT",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "uuid_utils",
+    "version": "0.19.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.54.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "websockets",
+    "version": "17.4",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "xxhash",
+    "version": "4.0.2",
+    "license": "BSD-2-Clause",
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "zstandard",
+    "version": "0.25.0",
+    "license": "BSD-3-Clause",
+    "requires_python": ">=3.9"
+  }
+]

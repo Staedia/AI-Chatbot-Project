@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sensor",
+    "topic": "catalogue.sensor",
+    "category": "product",
+    "title": "Pocket Sensor",
+    "keywords": [
+      "price",
+      "materials",
+      "stock"
+    ],
+    "content": "Pocket Sensor is a documented offering. Availability is unconfirmed.",
+    "product": {
+      "price": "19.95",
+      "currency": "USD",
+      "category": "Sensors",
+      "aliases": [
+        "sensor"
+      ]
+    }
+  },
+  {
+    "id": "router",
+    "topic": "catalogue.router",
+    "category": "product",
+    "title": "Nova Router",
+    "keywords": [
+      "price",
+      "materials",
+      "stock"
+    ],
+    "content": "Nova Router is a documented offering. Availability is unconfirmed.",
+    "product": {
+      "price": "75",
+      "currency": "USD",
+      "category": "Networking",
+      "aliases": [
+        "router"
+      ]
+    }
+  },
+  {
+    "id": "router-pro",
+    "topic": "catalogue.router-pro",
+    "category": "product",
+    "title": "Nova Router Pro",
+    "keywords": [
+      "price",
+      "materials",
+      "stock"
+    ],
+    "content": "Nova Router Pro is a documented offering. Availability is unconfirmed.",
+    "product": {
+      "price": "205",
+      "currency": "USD",
+      "category": "Networking",
+      "aliases": [
+        "router"
+      ]
+    }
+  },
+  {
+    "id": "ship",
+    "topic": "shipping.standard",
+    "category": "shipping",
+    "title": "Standard shipping",
+    "keywords": [
+      "shipping",
+      "delivery"
+    ],
+    "scope": "standard",
+    "content": "Shipping costs $6 USD. Shipping is free for orders of at least $75 USD. Packing takes 2-3 business days. Transit usually takes 4-8 business days after dispatch.",
+    "facts": {
+      "currency": "USD",
+      "rate": "6",
+      "free_shipping_threshold": "75",
+      "free_shipping_operator": "gte",
+      "packing_days": "2-3",
+      "transit_days": "4-8"
+    }
+  }
+]

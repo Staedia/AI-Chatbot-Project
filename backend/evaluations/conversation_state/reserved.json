@@ -1,0 +1,163 @@
+[
+  {
+    "id": "price-range-paraphrase",
+    "fixture": "forma",
+    "expected_behavior": "Keep both extrema and original catalogue scope; recompute current records.",
+    "turns": [
+      [
+        "Show the two ends of your price range.",
+        "Everyday Ceramic Set is cheapest at $48 AUD; The Weekend Chair is most expensive at $289 AUD."
+      ],
+      [
+        "Please run that check once more.",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "cheapest",
+        "most_expensive"
+      ],
+      "selected": [
+        "product-ceramic",
+        "product-chair"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "reverse-comparison",
+    "fixture": "electronics",
+    "expected_behavior": "Reverse subject/target and answer correct yes/no relation from current prices.",
+    "turns": [
+      [
+        "Is Pocket Sensor cheaper than Nova Router Pro?",
+        "Pocket Sensor is cheaper than Nova Router Pro by $185.05 USD."
+      ],
+      [
+        "Switch the subject to Nova Router Pro. Is the opposite comparison true?",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "comparison"
+      ],
+      "subject": "router-pro",
+      "target": "sensor",
+      "clarification": false
+    }
+  },
+  {
+    "id": "partial-mixed-correction",
+    "fixture": "courses",
+    "expected_behavior": "Replace product subject, retain recording-access subquestion.",
+    "turns": [
+      [
+        "What does the seminar cost and how long can I view recordings?",
+        "Research Seminar costs 210 EUR. Recordings remain accessible for 60 days after the course ends."
+      ],
+      [
+        "Sorry, the workshop instead; keep the other question.",
+        ""
+      ]
+    ],
+    "expect": {
+      "subject": "workshop",
+      "selected": [
+        "workshop",
+        "access"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "inclusive-budget-two-results",
+    "fixture": "forma",
+    "expected_behavior": "Preserve inclusive limit; compare only eligible results; no invented stock.",
+    "turns": [
+      [
+        "Show products below $100.",
+        "Everyday Ceramic Set and Soft Linen Pillow fit."
+      ],
+      [
+        "Make that at most $65.",
+        "Everyday Ceramic Set and Soft Linen Pillow fit the inclusive limit."
+      ],
+      [
+        "Keep the limit but compare the cheapest two.",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "comparison"
+      ],
+      "selected": [
+        "product-ceramic",
+        "product-pillow"
+      ],
+      "constraints": {
+        "maximum": "65",
+        "maximum_inclusive": true,
+        "currency": "AUD"
+      },
+      "clarification": false
+    }
+  },
+  {
+    "id": "ordinal-social-stock",
+    "fixture": "electronics",
+    "expected_behavior": "Resolve displayed candidate order, preserve resolved subject across thanks; stock stays unknown.",
+    "turns": [
+      [
+        "Tell me the router price.",
+        "Which router: Nova Router or Nova Router Pro?"
+      ],
+      [
+        "The second one.",
+        "Nova Router Pro costs $205 USD."
+      ],
+      [
+        "Thanks.",
+        "You are welcome."
+      ],
+      [
+        "Check its availability.",
+        ""
+      ]
+    ],
+    "expect": {
+      "operations": [
+        "availability"
+      ],
+      "subject": "router-pro",
+      "selected": [
+        "router-pro"
+      ],
+      "clarification": false
+    }
+  },
+  {
+    "id": "abandoned-task",
+    "fixture": "courses",
+    "expected_behavior": "Do not resurrect an explicitly abandoned request; ask what to verify.",
+    "turns": [
+      [
+        "What are the refund conditions?",
+        "An unstarted course may be refunded within 7 days."
+      ],
+      [
+        "Forget that.",
+        "Okay, that request is cleared."
+      ],
+      [
+        "Can you verify it?",
+        ""
+      ]
+    ],
+    "expect": {
+      "clarification": true
+    }
+  }
+]

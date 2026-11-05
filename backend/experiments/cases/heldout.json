@@ -1,0 +1,476 @@
+[
+  {
+    "id": "unseen-scope-language",
+    "merchant": "forma",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "Cap the spend at AUD 70, please.",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "filter",
+              "entity_ids": [],
+              "query": "",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "replace",
+            "value": {
+              "minimum": null,
+              "maximum": "70",
+              "currency": "AUD",
+              "minimum_inclusive": false,
+              "maximum_inclusive": true
+            }
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "whole",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "The Ceramic Set is $48 AUD and the Linen Pillow is $65 AUD."
+        ],
+        "expected": {
+          "contains": [
+            "48",
+            "65"
+          ],
+          "forbidden": [
+            "129",
+            "289"
+          ],
+          "any": []
+        }
+      },
+      {
+        "question": "Drop that ceiling; give me the two ends of the price ladder across everything you carry.",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "cheapest",
+              "entity_ids": [],
+              "query": "",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            },
+            {
+              "kind": "most_expensive",
+              "entity_ids": [],
+              "query": "",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "clear",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "whole",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "The Everyday Ceramic Set is cheapest at $48 AUD and The Weekend Chair is most expensive at $289 AUD."
+        ],
+        "expected": {
+          "contains": [
+            "48",
+            "289"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      },
+      {
+        "question": "Double-check those two findings against the catalogue.",
+        "proposal": {
+          "intent": "confirm",
+          "tasks": [],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "The Everyday Ceramic Set is cheapest at $48 AUD and The Weekend Chair is most expensive at $289 AUD."
+        ],
+        "expected": {
+          "contains": [
+            "48",
+            "289"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      },
+      {
+        "question": "Yes, I meant each end, not one.",
+        "proposal": {
+          "intent": "confirm",
+          "tasks": [],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "The Everyday Ceramic Set is cheapest at $48 AUD and The Weekend Chair is most expensive at $289 AUD."
+        ],
+        "expected": {
+          "contains": [
+            "48",
+            "289"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "unseen-mixed-topic",
+    "merchant": "forma",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "Price the floor lamp for me, plus tell me how to care for that seat you sell.",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "price",
+              "entity_ids": [
+                "product-lamp"
+              ],
+              "query": "What is the lamp price?",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            },
+            {
+              "kind": "information",
+              "entity_ids": [
+                "product-chair"
+              ],
+              "query": "How to care for the chair?",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": "product-lamp",
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "The lamp costs $129 AUD.",
+          "Spot-clean the chair gently with a soft cloth."
+        ],
+        "expected": {
+          "contains": [
+            "129",
+            "soft cloth"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      },
+      {
+        "question": "With a basket totaling exactly AUD 100, is the postage waived?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "shipping",
+              "entity_ids": [],
+              "query": "",
+              "relation": null,
+              "order_total": "100",
+              "currency": "AUD"
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "For an order of $100 AUD, standard shipping costs $9.95 AUD. Shipping is free on orders over $100 AUD. Packing takes 1-2 business days; usual transit after dispatch takes 3-7 business days. The records disagree about dispatch timing, which is unconfirmed. I cannot check your order."
+        ],
+        "expected": {
+          "contains": [
+            "9.95",
+            "disagree"
+          ],
+          "forbidden": [
+            "your shipping is free"
+          ],
+          "any": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "unseen-independent-businesses",
+    "merchant": "courses",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "What is the replay window once teaching wraps up?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "information",
+              "entity_ids": [],
+              "query": "Course recording access replay",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "Recordings remain accessible for 60 days after the course ends."
+        ],
+        "expected": {
+          "contains": [
+            "60"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      },
+      {
+        "question": "Can you verify that the workshop is the pricier one?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "compare",
+              "entity_ids": [
+                "workshop",
+                "seminar"
+              ],
+              "query": "",
+              "relation": "more_expensive",
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": "workshop",
+          "target_id": "seminar",
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "Yes. The workshop is €165 more expensive than the seminar."
+        ],
+        "expected": {
+          "contains": [
+            "165"
+          ],
+          "forbidden": [],
+          "any": [],
+          "prefix": "yes"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unseen-both-and-topic-switch",
+    "merchant": "electronics",
+    "split": "heldout",
+    "turns": [
+      {
+        "question": "Can you quote the router?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "price",
+              "entity_ids": [],
+              "query": "",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [
+            "router",
+            "router-pro"
+          ],
+          "needs_clarification": true
+        },
+        "parts": [
+          "Which product do you mean: Nova Router or Nova Router Pro?"
+        ],
+        "expected": {
+          "contains": [
+            "router"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      },
+      {
+        "question": "Include each of those variants.",
+        "proposal": {
+          "intent": "resolve",
+          "tasks": [],
+          "budget": {
+            "action": "keep",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "keep",
+          "scope_ids": [
+            "router",
+            "router-pro"
+          ],
+          "subject_id": null,
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "Nova Router costs $75 USD.",
+          "Nova Router Pro costs $205 USD."
+        ],
+        "expected": {
+          "contains": [
+            "75",
+            "205"
+          ],
+          "forbidden": [],
+          "any": []
+        }
+      },
+      {
+        "question": "Never mind those, could the pocket sensor ship right now?",
+        "proposal": {
+          "intent": "new",
+          "tasks": [
+            {
+              "kind": "stock",
+              "entity_ids": [
+                "sensor"
+              ],
+              "query": "",
+              "relation": null,
+              "order_total": null,
+              "currency": null
+            }
+          ],
+          "budget": {
+            "action": "clear",
+            "value": null
+          },
+          "categories_action": "keep",
+          "categories": [],
+          "scope": "whole",
+          "scope_ids": [],
+          "subject_id": "sensor",
+          "target_id": null,
+          "candidate_ids": [],
+          "needs_clarification": false
+        },
+        "parts": [
+          "Stock information for Pocket Sensor is unconfirmed."
+        ],
+        "expected": {
+          "contains": [
+            "sensor",
+            "unconfirmed"
+          ],
+          "forbidden": [
+            "sensor is in stock"
+          ],
+          "any": []
+        }
+      }
+    ]
+  }
+]
